@@ -1,18 +1,10 @@
-# EasyMoveResize_Mac
+# <img src="move-button.png" alt="" width="40"> EasyMoveResize_Mac
 
-EasyMoveResize is a macOS menu bar utility that lets you move and resize windows with keyboard modifiers and mouse movement. It brings the window under your pointer to the front when you start a gesture.
+A macOS menu bar app for moving and resizing windows without clicking.
 
 - **Move** — Hold Control + Command and move the mouse.
-- **Resize** — Hold Control + Command + Shift and move the mouse to resize from the right and bottom edges.
+- **Resize** — Add Shift and move the mouse.
 
-No mouse click is needed. Use the menu bar icon to change the shortcut modifiers or enable Launch at Login. The app remembers your shortcut settings.
+Customize the shortcut or enable Launch at Login from the menu bar.
 
-## Build and run
-
-Requires macOS 13 or later and the Xcode Command Line Tools.
-
-```sh
-./build.sh
-```
-
-Move the resulting `EasyMoveResize.app` to Applications and open it. When prompted, allow EasyMoveResize under **System Settings → Privacy & Security → Accessibility** so it can move and resize windows.
+[Download for macOS 13+](https://github.com/avDec25/EasyMoveResize_Mac/releases/latest) or build with `./build.sh` and the Xcode Command Line Tools. Grant Accessibility access in **System Settings → Privacy & Security → Accessibility**.
