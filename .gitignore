@@ -1,0 +1,11 @@
+# macOS Finder metadata
+.DS_Store
+
+# Build output
+/EasyMoveResize.app/
+*.dSYM/
+
+# Xcode and Swift build files
+/.build/
+/DerivedData/
+xcuserdata/
